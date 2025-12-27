@@ -1,0 +1,3 @@
+export const SUPABASE_URL = "https://tveypwwqcpmcbqffawmy.supabase.co";
+export const SUPABASE_KEY =
+  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR2ZXlwd3dxY3BtY2JxZmZhd215Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQ0NjE5NTIsImV4cCI6MjA4MDAzNzk1Mn0.2NqDnoXQhLNyVF-FeyReNdPCaNry1BIIZiE508boehQ";
